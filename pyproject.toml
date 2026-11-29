@@ -23,7 +23,7 @@ classifiers = [
 ]
 dependencies = [
   "fastmcp==4.1.8",
-  "httpx>=0.28.1",
+  "httpx>=0.29.0",
   "uvicorn>=0.30",
   "pydantic>=2.7",
   "pydantic-settings>=2.4",
