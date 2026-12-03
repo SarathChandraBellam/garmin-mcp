@@ -5,6 +5,7 @@
 [![MCP](https://img.shields.io/badge/MCP-2025--06--18-blue)](https://modelcontextprotocol.io)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org)
+[![M8ven Score](https://m8ven.ai/badge/mcp/sarathchandrabellam-garmin-mcp-thet4w?v=c451aad561ad66ed551919577d7fc900)](https://m8ven.ai/mcp/sarathchandrabellam-garmin-mcp-thet4w?s=readme)
 
 A **stateless, bring-your-own-key** [Model Context Protocol](https://modelcontextprotocol.io)
 server that lets an MCP client (Cursor, Claude, and others) read **your** Garmin
