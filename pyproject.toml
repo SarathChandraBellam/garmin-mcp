@@ -42,7 +42,7 @@ garmin-mcp = "garmin_mcp.server:main"
 [dependency-groups]
 dev = [
   "black>=25.1",
-  "ruff>=0.17.5",
+  "ruff>=0.17.8",
   "mypy>=2.4.1",
   "pytest>=9.2.0",
   "pytest-cov>=6",
